@@ -13,6 +13,8 @@ import DonationMap    from './pages/charity/DonationMap';
 import Impact         from './pages/charity/Impact';
 import Claims         from './pages/charity/Claims';
 import AdminOverview  from './pages/admin/AdminOverview';
+import AdminOrgs      from './pages/admin/AdminOrgs';
+import AdminUsers     from './pages/admin/AdminUsers';
 import Donations      from './pages/manager/Donations';
 
 const HOME = {
@@ -80,6 +82,12 @@ function AppRoutes() {
       {/* Admin */}
       <Route path="/admin" element={
         <Protected roles={['admin']}><AdminOverview /></Protected>
+      } />
+      <Route path="/admin/orgs" element={
+        <Protected roles={['admin']}><AdminOrgs /></Protected>
+      } />
+      <Route path="/admin/users" element={
+        <Protected roles={['admin']}><AdminUsers /></Protected>
       } />
 
       {/* Catch-all redirect */}
